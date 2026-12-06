@@ -1,2 +1,2 @@
-# TP1-Test-GIT-BASH.
+# TP1-valori-GIT-BASH.
 repo for testing Git bash
